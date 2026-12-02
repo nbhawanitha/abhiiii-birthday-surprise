@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Dancing+Script:wght@600;700&family=Great+Vibes&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+
+:root {
+  --bg-navy: #080B35;
+  --bg-purple: #28205B;
+  --color-pink: #FF70C8;
+  --color-pink-glow: rgba(255, 112, 200, 0.45);
+  --color-gold: #FFD76A;
+  --color-gold-glow: rgba(255, 215, 106, 0.45);
+  --color-white: #FFF8FF;
+  --color-purple-glow: rgba(40, 32, 91, 0.6);
+  --font-main: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-cursive: 'Dancing Script', cursive;
+  --font-handwriting: 'Caveat', cursive;
+  --font-serif: 'Playfair Display', serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  background-color: var(--bg-navy);
+  color: var(--color-white);
+  font-family: var(--font-main);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  user-select: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #060824;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-pink) 0%, var(--bg-purple) 100%);
+  border-radius: 9999px;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: rgba(18, 16, 58, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 112, 200, 0.22);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45), 0 0 20px rgba(255, 112, 200, 0.12);
+  border-radius: 24px;
+}
+
+.glass-card {
+  background: rgba(28, 24, 76, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 215, 106, 0.18);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+  border-radius: 20px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(255, 112, 200, 0.45);
+  box-shadow: 0 12px 32px rgba(255, 112, 200, 0.22);
+}
+
+/* Glowing Buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #FF70C8 0%, #D83196 50%, #9B22C4 100%);
+  color: #FFF8FF;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 25px rgba(255, 112, 200, 0.6), 0 4px 15px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 0 35px rgba(255, 112, 200, 0.85), 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.btn-primary:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #FFD76A 0%, #F59E0B 100%);
+  color: #080B35;
+  font-weight: 700;
+  box-shadow: 0 0 25px rgba(255, 215, 106, 0.55);
+}
+
+.btn-gold:hover {
+  box-shadow: 0 0 35px rgba(255, 215, 106, 0.85);
+}
+
+.btn-outline {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 112, 200, 0.4);
+  color: #FFF8FF;
+  padding: 12px 26px;
+  border-radius: 9999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: rgba(255, 112, 200, 0.2);
+  border-color: #FF70C8;
+  transform: translateY(-2px);
+}
+
+/* Typography Helpers */
+.font-cursive {
+  font-family: var(--font-cursive);
+}
+
+.font-handwriting {
+  font-family: var(--font-handwriting);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.text-pink-glow {
+  color: var(--color-pink);
+  text-shadow: 0 0 16px rgba(255, 112, 200, 0.7);
+}
+
+.text-gold-glow {
+  color: var(--color-gold);
+  text-shadow: 0 0 16px rgba(255, 215, 106, 0.7);
+}
+
+/* Section Container */
+.section-wrapper {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  z-index: 10;
+}
+
+/* Responsive constraints */
+.content-box {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}

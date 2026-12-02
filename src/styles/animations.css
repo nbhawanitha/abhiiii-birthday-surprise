@@ -1,0 +1,212 @@
+/* Twinkling Stars */
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 6px #FFD76A);
+  }
+}
+
+.animate-twinkle {
+  animation: twinkle 3s ease-in-out infinite;
+}
+
+/* Gentle Floating */
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(1.5deg);
+  }
+}
+
+.animate-float {
+  animation: floatGentle 4s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: floatGentle 6s ease-in-out infinite;
+}
+
+/* Candle Flame Flicker */
+@keyframes flameFlicker {
+  0%, 100% {
+    transform: scale(1) rotate(-1deg);
+    opacity: 0.95;
+    filter: drop-shadow(0 0 8px #FFD76A) drop-shadow(0 0 16px #FF70C8);
+  }
+  25% {
+    transform: scale(1.08, 0.92) rotate(2deg);
+    opacity: 1;
+    filter: drop-shadow(0 0 12px #FFD76A) drop-shadow(0 0 20px #FF70C8);
+  }
+  50% {
+    transform: scale(0.94, 1.05) rotate(-2deg);
+    opacity: 0.9;
+    filter: drop-shadow(0 0 7px #FFD76A) drop-shadow(0 0 14px #FF70C8);
+  }
+  75% {
+    transform: scale(1.05, 0.98) rotate(1deg);
+    opacity: 1;
+    filter: drop-shadow(0 0 11px #FFD76A) drop-shadow(0 0 18px #FF70C8);
+  }
+}
+
+.animate-flame {
+  animation: flameFlicker 1.4s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+/* Candle Smoke on blow out */
+@keyframes candleSmoke {
+  0% {
+    opacity: 0.8;
+    transform: translateY(0) scale(0.6);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-30px) scale(1.8) rotate(20deg);
+  }
+}
+
+.animate-smoke {
+  animation: candleSmoke 1s forwards ease-out;
+}
+
+/* Floating Hearts & Sparkles rising */
+@keyframes floatUp {
+  0% {
+    transform: translateY(100vh) scale(0.5) rotate(0deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.7;
+  }
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-10vh) scale(1.2) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.animate-float-up {
+  animation: floatUp 12s linear infinite;
+}
+
+/* Balloon Swaying */
+@keyframes balloonSway {
+  0%, 100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-16px) rotate(4deg);
+  }
+}
+
+.animate-balloon {
+  animation: balloonSway 3.5s ease-in-out infinite;
+}
+
+/* Glow Pulse */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(255, 112, 200, 0.4), 0 0 30px rgba(40, 32, 91, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 35px rgba(255, 112, 200, 0.8), 0 0 55px rgba(255, 215, 106, 0.5);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2.5s ease-in-out infinite;
+}
+
+/* 3D Flip Card Styles */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Shimmer Line */
+@keyframes shimmerPass {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.15) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmerPass 3s infinite;
+}
+
+/* Kitten Ear Wiggle */
+@keyframes earWiggle {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-8deg);
+  }
+}
+
+.animate-ear-left {
+  animation: earWiggle 3s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+@keyframes earWiggleRight {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(8deg);
+  }
+}
+
+.animate-ear-right {
+  animation: earWiggleRight 3s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+/* Kitten Tail Swish */
+@keyframes tailSwish {
+  0%, 100% {
+    transform: rotate(-15deg);
+  }
+  50% {
+    transform: rotate(15deg);
+  }
+}
+
+.animate-tail {
+  animation: tailSwish 2.5s ease-in-out infinite;
+  transform-origin: bottom left;
+}
